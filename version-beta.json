@@ -1,0 +1,8 @@
+{
+  "versionCode": 200,
+  "versionName": "1.0.A-beta",
+  "apkUrl": "https://a9e0e33f684d2fb76.app.workbuddy.host/desktop/Find-Out-More-V1.0.A-beta-win32-x64.zip?sharecode=PVFSORAIUB",
+  "changelog": "Windows 桌面体验版 v1.0.A-beta。电脑版已启用独立版本序列，与手机不同步。\n\n下载完成后会自动打开所在文件夹，请手动解压并覆盖旧目录（覆盖前先退出程序）。",
+  "force": false,
+  "minVersionCode": 0
+}

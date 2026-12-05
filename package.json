@@ -1,0 +1,16 @@
+{
+  "name": "find-out-more",
+  "version": "1.0.0",
+  "productName": "Find Out More V1.0.A",
+  "description": "Find Out More - 全新价 + 闲鱼在售挂牌价实时查询",
+  "main": "main.js",
+  "author": "程艾影",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-packager . \"Find Out More V1.0.A\" --platform=win32 --arch=x64 --icon=build/icon.ico --out=dist --overwrite --ignore=dist"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-packager": "^17.1.2"
+  }
+}

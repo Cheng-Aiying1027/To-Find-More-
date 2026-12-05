@@ -22,13 +22,13 @@
 
 ## 🏗️ 项目结构
 
-| 目录                       | 说明                                   |
-| ------------------------ | ------------------------------------ |
-| `price-radar-apk/`       | Android 工程（Java + WebView，Gradle 构建） |
-| `find-out-more-desktop/` | Windows 桌面版（Electron）                |
-| `fom-shared/`            | 双端共用的前端页面 `index.html`               |
-| `ota-source/`            | OTA 在线更新源站点（版本清单 + 安装包）              |
-| 根目录 `.md` / `.txt`       | 更新日志、OTA 配置说明等文档                     |
+| 目录 | 说明 |
+|------|------|
+| `price-radar-apk/` | Android 工程（Java + WebView，Gradle 构建） |
+| `find-out-more-desktop/` | Windows 桌面版（Electron） |
+| `fom-shared/` | 双端共用的前端页面 `index.html` |
+| `ota-source/` | OTA 在线更新源站点（版本清单 + 安装包） |
+| 根目录 `.md` / `.txt` | 更新日志、OTA 配置说明等文档 |
 
 ---
 
@@ -46,16 +46,13 @@
 ## 🚀 本地构建
 
 **Android**
-
 ```bash
 cd price-radar-apk
 ./gradlew assembleRelease
 ```
-
 产物位于 `app/build/outputs/apk/release/`。（签名密钥 `fom-release.jks` 不随仓库分发，需自行配置。）
 
 **Windows**
-
 ```bash
 cd find-out-more-desktop
 npm install
@@ -86,3 +83,8 @@ npm run dist       # 打包 Windows x64 绿色版
 程艾影
 
 ---
+
+<!--
+仓库简介（复制到你 GitHub 仓库的 Description 栏）：
+Find Out More —— 输入商品名，一次看清全新价与闲鱼二手挂牌价。支持 Android/Windows 双端，内置正式版/体验版双渠道在线更新，抓不到就如实报错，绝不编造价格。
+-->

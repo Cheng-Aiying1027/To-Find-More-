@@ -1,0 +1,8 @@
+{
+  "versionCode": 119,
+  "versionName": "1.2.A",
+  "apkUrl": "https://a9e0e33f684d2fb76.app.workbuddy.host/fom-v1.2.A.apk?sharecode=PVFSORAIUB",
+  "changelog": "1. 修复在线更新检查在部分环境下的兼容性问题\n2. 保持正式版与体验版双渠道更新能力",
+  "force": false,
+  "minVersionCode": 0
+}

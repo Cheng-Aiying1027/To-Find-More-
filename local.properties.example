@@ -1,0 +1,3 @@
+# 按你的本机 SDK 路径填写，例如：
+# sdk.dir=/Users/你的用户名/Library/Android/sdk
+sdk.dir=请填写你的Android SDK路径
